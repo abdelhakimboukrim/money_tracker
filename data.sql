@@ -1,3 +1,4 @@
+-- Active: 1797333918738@@127.0.0.1@3306@money_tracker
 USE money_tracker;
 INSERT into Categories (name,Description) VALUES
 ('Food', 'Groceries, restaurants and coffee'),
@@ -11,16 +12,11 @@ INSERT into Categories (name,Description) VALUES
 
 -- test
 SELECT  * FROM Categories WHERE name= 'Alimentaton' or `categoryID`=1;
-SELECT * from Categories 
 
 
 
 
--- testting
-INSERT INTO Transactions (Amount, Description, type,Date, category_id)
-VALUES (50, 'test', 'income', '2026-12-01',10);
-SELECT * from Transactions ;
-DELETE from Transactions ;
+
 
 
 insert into Transactions (Amount , Description, type, Date ,category_id )
@@ -71,3 +67,15 @@ VALUES
 
 
 
+
+
+
+
+
+SELECT * FROM Transactions WHERE id = 13;
+UPDATE Transactions SET description = 'Taxi to the airport' WHERE id = 12;
+SELECT * FROM transactions WHERE 
+
+
+SELECT * FROM Transactions WHERE id = 37;
+DELETE FROM Transactions WHERE id = 37 ;
